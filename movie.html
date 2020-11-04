@@ -119,38 +119,38 @@
           <div class="col-12">
             <ul style="list-style-type:none;">
               <li class="category">
-                <a id="category"  href="#">Featured</a>
+                <a id="category"  href="movie.html">Featured</a>
               </li>
               <li class="category">
-                <a id="category" href="#">Action/Adventure</a>
+                <a id="category" href="action.html">Action/Adventure</a>
               </li>
               <li class="category">
-                <a id="category" href="#">Comedy</a>
+                <a id="category" href="Comedy.html">Comedy</a>
               </li>
               <li class="category">
-                <a id="category" href="#">Crime/Mystery</a>
+                <a id="category" href="Crime.html">Crime/Mystery</a>
               </li>
               <li class="category">
-                <a id="category" href="#">Crime/Mystery</a>
+                <a id="category" href="Drama.html">Drama</a>
               </li>
               <li class="category">
-                <a id="category" href="#">Horror</a>
+                <a id="category" href="horror.html">Horror</a>
               </li>
               <li class="category">
-                <a id="category" href="#">Romance</a>
+                <a id="category" href="Romance.html">Romance</a>
               </li>
               <li class="category">
-                <a id="category" href="#">Science-Fiction</a>
+                <a id="category" href="Science-Fiction.html">Science-Fiction</a>
               </li>
               <li class="category">
-                <a id="category" href="#">Suspense/Thriller</a>
+                <a id="category" href="Thriller.html">Suspense/Thriller</a>
               </li>
             </ul>
           </div>
         </div>
-        <div class="row" id="song">
+        <div class="row" id="mov">
           <script>
-            let requestURL = 'music.json'; 
+            let requestURL = 'test20cen.json'; 
             let request = new XMLHttpRequest(); 
             request.onreadystatechange = function () { 
                 if (request.readyState == 4 && request.status == 200) {             
@@ -160,14 +160,14 @@
             request.send(); 
             
             function dataReportStatus(data) { 
-                var song = "";
+                var mov = "";
                 for(let i = 0; i < data.length ; i++){
-                    song += "<div class='col-2 m-3 mb-0'>";
-                    song += "<img class='img-fluid' src='"+ data[i].image +"' ;>" + "<br>";
-                    song += "<p id='name' style='color:#000'>" + data[i].song + "</p>";
-                    song += "</div>";
+                    mov += "<div class='col-2 p-0 m-3 mb-0'>";
+                    mov += "<img class='img-fluid' src='"+ data[i].poster_url +"' ;>" + "<br>";
+                    mov += "<p id='name' style='color:#000'>" + data[i].title + "</p>";
+                    mov += "</div>";
     
-                    document.getElementById("song").innerHTML = song;
+                    document.getElementById("mov").innerHTML = mov;
                 }
             }
         </script> 
