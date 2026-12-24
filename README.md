@@ -17,8 +17,8 @@ All three pages read film data from `20cenData.json`. The search box is only for
 The pages load a JSON file, so open them through a local server. With Python 3:
 
 ```sh
-git clone https://github.com/pengpal/callme20thcenturystudios.git
-cd callme20thcenturystudios
+git clone https://github.com/pengpal/callme-20th-century-studios.git
+cd callme-20th-century-studios
 python3 -m http.server
 ```
 
