@@ -26,4 +26,4 @@ Then open `http://localhost:8000`. Posters and videos load from the studio's ser
 
 ## Team
 
-[@pengpal](https://github.com/pengpal), [@fordntp](https://github.com/fordntp), [@cchulalak](https://github.com/cchulalak), [@DevJubjang](https://github.com/DevJubjang)
+[@pengpal](https://github.com/pengpal), [@fordntp](https://github.com/fordntp), [@chayanpx](https://github.com/chayanpx), [@DevJubjang](https://github.com/DevJubjang)
