@@ -1,18 +1,14 @@
 # 20th Century Studios website practice
 
-A practice copy of the 20th Century Studios website, built by four students in 2020 with HTML, CSS, Bootstrap and jQuery.
+`HTML` `CSS` `JavaScript` `Bootstrap 4` `jQuery`
+
+A practice copy of the 20th Century Studios website, built by four students in 2020.
 
 > This is a school project. It is not connected to or endorsed by 20th Century Studios or Disney. The studio name, logo, film images and descriptions belong to their owners.
 
-## Pages
+<img src="preview.png" alt="The Movies page with genre filters and a grid of film posters" width="100%">
 
-- **Home** (`index.html`): featured films in a carousel and rows of posters.
-- **Movies** (`movie.html`): all films, with buttons to filter by genre.
-- **Film page** (`OfficialSite.html?movie=...`): details, trailer, videos and recommended films.
-
-All three pages read film data from `20cenData.json`. The search box is only for show.
-
-## Run it
+## Quick start
 
 The pages load a JSON file, so open them through a local server. With Python 3:
 
@@ -22,7 +18,31 @@ cd callme-20th-century-studios
 python3 -m http.server
 ```
 
-Then open `http://localhost:8000`. Posters and videos load from the studio's servers and YouTube, so some may stop working.
+Then open `http://localhost:8000`.
+
+## How it works
+
+There is no backend. All 122 films live in `20cenData.json`, and each page loads that file and builds its HTML from it.
+
+```
+index.html           featured films in a carousel, rows of posters
+movie.html           every film, sorted by title, with genre filters
+OfficialSite.html    one page for any film
+20cenData.json       titles, posters, trailers, cast, genres
+```
+
+The film page is a single template. It reads the title from the URL and finds the matching film:
+
+```js
+const movieName = new URLSearchParams(window.location.search).get('movie');
+var movie = data.find(e => e.title.toLowerCase() === movieName.toLowerCase());
+```
+
+Adding a film means adding one object to the JSON file. No new page is needed.
+
+## Known issues
+
+- Posters and videos load from the studio's servers and YouTube, so some may stop working.
 
 ## Team
 
