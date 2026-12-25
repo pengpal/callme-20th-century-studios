@@ -46,7 +46,7 @@ Adding a film means adding one object to the JSON file. No new page is needed.
 
 ## Team
 
-[@pengpal](https://github.com/pengpal), [@fordntp](https://github.com/fordntp), [@chayanpx](https://github.com/chayanpx), [@DevJubjang](https://github.com/DevJubjang)
+[@pengpal](https://github.com/pengpal), [@fordntp](https://github.com/fordntp), [@chayanpx](https://github.com/chayanpx), [@JubjangDevper](https://github.com/JubjangDevper)
 
 <br>
 
