@@ -27,3 +27,8 @@ Then open `http://localhost:8000`. Posters and videos load from the studio's ser
 ## Team
 
 [@pengpal](https://github.com/pengpal), [@fordntp](https://github.com/fordntp), [@chayanpx](https://github.com/chayanpx), [@DevJubjang](https://github.com/DevJubjang)
+
+<br>
+
+<a href="https://github.com/pengpal#gh-light-mode-only"><img src="https://raw.githubusercontent.com/pengpal/pengpal/main/art/headers/callme-20th-century-studios-light.svg" alt="Back to pengpal's profile"></a>
+<a href="https://github.com/pengpal#gh-dark-mode-only"><img src="https://raw.githubusercontent.com/pengpal/pengpal/main/art/headers/callme-20th-century-studios-dark.svg" alt="Back to pengpal's profile"></a>
