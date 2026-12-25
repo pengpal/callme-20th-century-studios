@@ -1,12 +1,18 @@
-# 20th Century Studios website practice
+<div align="center">
 
-`HTML` `CSS` `JavaScript` `Bootstrap 4` `jQuery`
+<img src="icon.svg" alt="" width="112">
+
+# 20th Century Studios website practice
 
 A practice copy of the 20th Century Studios website, built by four students in 2020.
 
-> This is a school project. It is not connected to or endorsed by 20th Century Studios or Disney. The studio name, logo, film images and descriptions belong to their owners.
+`HTML` `CSS` `JavaScript` `Bootstrap 4` `jQuery`
+
+</div>
 
 <img src="preview.png" alt="The Movies page with genre filters and a grid of film posters" width="100%">
+
+> This is a school project. It is not connected to or endorsed by 20th Century Studios or Disney. The studio name, logo, film images and descriptions belong to their owners.
 
 ## Quick start
 
